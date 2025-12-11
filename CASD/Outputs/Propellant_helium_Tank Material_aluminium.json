@@ -1,0 +1,32 @@
+{
+    "Dry Mass (kg)": 0.5796274789466019,
+    "Wet Mass (kg)": 0.8585987240770903,
+    "Unusable Pressure (Bar)": 6.756546489612858,
+    "Engine": {
+        "Thrust (N):": 0.29037663621274773,
+        "Mass Flow Rate (g/s):": 0.16684823257320403,
+        "Area (mm^2):": 0.3780722982950961,
+        "Isp": 159.67599531364073,
+        "Feed Pressure (Bar)": 3.0,
+        "Mass (g)": 0.004564088785018399
+    },
+    "Tank": {
+        "Tank Pressure (Bar)": 187.8273244806429,
+        "Tank Inner Diameter (mm)": 179.25033217375884,
+        "Tank Outer Diameter (mm)": 182.74966782624116,
+        "Tank Wall Thickness (mm)": 1.7496678262411665,
+        "Tank Unusable Propellant (g)": 13.394965054806187,
+        "Dry Mass (g)": 499.62291485781685,
+        "Wet Mass (g)": 858.5987240770903,
+        "Tank Yield Stress (MPa)": 276.0
+    },
+    "Main Fuel Valve": {
+        "Pressure Drop(Bar)": 1.8782732448064292
+    },
+    "Check Fuel Valve": {
+        "Pressure Drop(Bar)": 1.8782732448064292
+    },
+    "Propellant": "helium",
+    "Tank Material": "aluminium",
+    "Tank Yield Stress (MPa)": 276.0
+}

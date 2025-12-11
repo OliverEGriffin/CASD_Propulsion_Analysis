@@ -1,0 +1,13 @@
+{
+  "helium":{
+    "Molecular Mass":4.003,
+    "Specific Gas Constant":2077.1,
+    "Specific Heat Ratio":1.667
+  },
+  "nitrogen":{
+    "Molecular Mass":28.013,
+    "Specific Gas Constant":296.8,
+    "Specific Heat Ratio":1.4
+  }
+
+}

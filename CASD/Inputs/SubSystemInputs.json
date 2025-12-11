@@ -1,0 +1,38 @@
+{
+  "mission_burns":[
+    {
+      "name":"Burn 1",
+      "delta_v":9.85,
+      "time": 100000
+    },
+    {
+      "name":"Burn 2",
+      "delta_v":6.29,
+      "time": 200000
+    },
+    {
+      "name":"Burn 3",
+      "delta_v":6.29,
+      "time": 300000
+    },
+    {
+      "name":"Burn 4",
+      "delta_v":6.29,
+      "time": 400000
+    },
+    {
+      "name":"Burn 5",
+      "delta_v":6.29,
+      "time": 500000
+    },
+    {
+      "name":"Burn 6",
+      "delta_v":46.58,
+      "time": 600000
+    }
+  ],
+  "temperature":293.15,
+  "dry_mass":4.383,
+  "maximum_burn_time":900,
+  "delta_v_error":0.1
+}

@@ -1,0 +1,44 @@
+{
+  "aluminium_6061_t6":{
+    "Ignore Material":true,
+    "Density":2700,
+    "Yield Stress":270000000
+  },
+  "ti_10v_2fe_3al":{
+    "Ignore Material":true,
+    "Density":4650,
+    "Yield Stress":1140000000
+  },
+  "stainless_steel_316":{
+    "Ignore Material":true,
+    "Density":8000,
+    "Yield Stress":290000000
+  },
+  "titanium_printed_standard":{
+    "Ignore Material":true,
+    "referance":"https://www.materialise.com/en/industrial/3d-printing-materials/titanium",
+    "Density":4360,
+    "Yield Stress":830000000
+  },
+  "titanium_printed_performance":{
+    "Ignore Material":true,
+    "referance":"https://www.materialise.com/en/industrial/3d-printing-materials/titanium",
+    "Density":4390,
+    "Yield Stress":900000000
+  },
+  "aluminium":{
+    "Ignore Material":false,
+    "Density":2700,
+    "Yield Stress":276000000
+  },
+  "titanium":{
+    "Ignore Material":false,
+    "Density":4650,
+    "Yield Stress":1170000000
+  },
+  "steel":{
+    "Ignore Material":false,
+    "Density":8027,
+    "Yield Stress":205000000
+  }
+}

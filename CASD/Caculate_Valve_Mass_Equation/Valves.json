@@ -1,0 +1,29 @@
+{
+  "A":{
+    "Mass":1600,
+    "Port Size":1000000,
+    "pressure psi":3000
+    "k":1,
+    "power":7.8,
+    "Lohm Rate":1800
+    "reference":"https://www.theleeco.com/product/piloting-single-coil-solenoid-valve/"
+  },
+  "B":{
+    "Mass":1600,
+    "Port Size":1000000,
+    "pressure psi":3000,
+    "k":1,
+    "power":7.8,
+    "Lohm Rate":1800
+    "reference":"https://www.theleeco.com/product/piloting-single-coil-solenoid-valve/"
+  },
+  "C":{
+    "Mass":1600,
+    "Port Size":1000000,
+    "pressure psi":3000
+    "k":1,
+    "power":7.8,
+    "Lohm Rate":1800
+    "reference":"https://www.theleeco.com/product/piloting-single-coil-solenoid-valve/"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "g":9.81,
+  "R":8.314,
+  "maximum_tank_diameter":0.25,
+  "minimum_tank_diameter":0.15,
+  "error_tolerance":0.001,
+  "engine_efficiency_factor":0.9,
+  "valve_pressure_drop":0.01,
+  "valve_mass":0.02,
+  "pressure_transducer_mass":0.01,
+  "pressure_transducer_number":2,
+  "excess_mass_factor":1.2,
+  "burst_safety_factor":1.6,
+  "excess_delta_v":1.05,
+  "initial_pressure_guess":15000000,
+  "engine_feed_pressure":300000,
+  "simulation_material":"aluminium_6061_t6",
+  "simulation_propellant":"nitrogen"
+
+}
